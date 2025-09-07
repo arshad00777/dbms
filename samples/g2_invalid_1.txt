@@ -1,0 +1,5 @@
+start
+int x;
+x := 5
+out x
+end
